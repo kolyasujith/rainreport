@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; --page:#fff; --card:#f4f4f0; --ink:#15201f; --soft:#5d6866; --water:#0b7068; --deep:#0a4a52; --top:#2baa9a; --mist:#bfe9df; --on:#fff }
+@media (prefers-color-scheme: dark) { :root { --page:#0b0f0e; --card:#1b1c1b; --ink:#f3f6f5; --soft:#a3aeab; --water:#63d6c4; --mist:#1f5650; --on:#111 } }
+* { box-sizing: border-box; margin: 0 }
+body { background: var(--page); color: var(--ink); font: 17px/1.55 -apple-system, "SF Pro Text", system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+main, header, footer { width: min(720px, 100% - 40px); margin: 0 auto }
+header { display: flex; align-items: center; gap: 12px; padding: 28px 0 }
+header a.name { display: flex; align-items: center; gap: 12px; font: 700 20px/1 ui-rounded, "SF Pro Rounded", system-ui; color: inherit; text-decoration: none }
+header img { width: 40px; height: 40px; border-radius: 10px }
+nav { margin-left: auto; display: flex; gap: 20px }
+nav a, footer a, p a, li a { color: var(--water); text-decoration: none; font-weight: 600 }
+a:hover { text-decoration: underline }
+h1 { font: 800 clamp(38px, 8vw, 60px)/1.04 ui-rounded, "SF Pro Rounded", system-ui; letter-spacing: -.02em; text-wrap: balance; padding: 32px 0 16px }
+h2 { font: 700 22px/1.25 ui-rounded, "SF Pro Rounded", system-ui; margin: 0 0 6px; text-wrap: balance }
+.lead { font-size: 20px; color: var(--soft); max-width: 34em }
+.cards { display: grid; gap: 14px; margin: 36px 0 }
+.card { background: var(--card); border-radius: 26px; padding: 24px 26px }
+.card p + p, .card ul { margin-top: 8px } .card ul { padding-left: 20px }
+.small { color: var(--soft); font-size: 15px }
+.sea { position: relative; margin-top: 48px; color: #fff; background: linear-gradient(var(--top), #117d77 40%, var(--deep)) }
+.sea svg { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: 44px; display: block }
+.sea .in { width: min(720px, 100% - 40px); margin: 0 auto; padding: 56px 0 72px }
+.big { font: 700 clamp(88px, 24vw, 168px)/.95 ui-rounded, "SF Pro Rounded", system-ui; letter-spacing: -.03em; font-variant-numeric: tabular-nums } .big span { font-size: .34em; font-weight: 600; opacity: .8; letter-spacing: 0; margin-left: .2em }
+footer { padding: 32px 0 56px; color: var(--soft); font-size: 14px; display: grid; gap: 10px }
